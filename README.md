@@ -2,6 +2,8 @@
 
 一个纯前端的网络安全练习题库，用于巩固 Web、密码学、日志分析与杂项基础。无需登录、无需后端，进度保存在浏览器本地。
 
+在线访问：<https://kabaker915.github.io/lifeng-ctfhub/>
+
 > **禁止商用。** 代码以 PolyForm Noncommercial License 1.0.0 授权，内容以 CC BY-NC-SA 4.0 授权。
 > 本项目是「砺锋 LIFENG 攻防进阶平台」的独立配套项目，所有题目均为虚构环境，仅用于合法学习。
 
